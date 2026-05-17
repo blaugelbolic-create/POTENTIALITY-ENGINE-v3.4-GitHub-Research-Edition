@@ -1,0 +1,165 @@
+MAIN DEMO STDOUT:
+========================================================================
+POTENTIALITY ENGINE v3.4 - GITHUB RESEARCH EDITION
+Symbolic ontology feedback engine
+========================================================================
+POTENTIALITY ENGINE is an experimental symbolic reflection tool.
+
+It does not prove metaphysical claims.
+It does not predict future events.
+It is not medical, psychological, legal, financial or therapeutic advice.
+It is a philosophical and creative research instrument for recursive inquiry,
+intention mapping, resonance tracking and question generation.
+========================================================================
+Start: Was ist die Quelle der Wirklichkeit und der Moeglichkeit?
+========================================================================
+
+------------------------------------------------------------------------
+CYCLE 0 | QUESTION: Was ist die Quelle der Wirklichkeit und der Moeglichkeit?
+[LANGUAGE] de
+[EMPIRIE] ['quelle', 'wirklichkeit', 'moeglichkeit', 'bewusstsein', 'ursprung', 'verbindung']
+[SUBSTANZ] {'quelle': 'LEICHT', 'wirklichkeit': 'LEICHT', 'moeglichkeit': 'LEICHT', 'bewusstsein': 'LEICHT', 'ursprung': 'LEICHT', 'verbindung': 'LEICHT'}
+[FORM] {'quelle': 'SURFACE', 'wirklichkeit': 'SURFACE', 'moeglichkeit': 'SURFACE', 'bewusstsein': 'SURFACE', 'ursprung': 'SURFACE', 'verbindung': 'SURFACE'}
+[UR-INTENTION] living_source {'living_source': 1.0, 'connection': 0.5, 'empirical_clarity': 0.5, 'openness': 0.5, 'self_awareness': 0.5}
+[INTERPRETATION] Ausrichtung auf lebendigen Ursprung und Quellenbezug
+[URBEWUSSTSEIN] uses pure potentiality through intention to shape reality
+[CHANNEL AFTER] {'clarity': 0.339, 'noise': 0.661, 'tension': 0.184, 'flow_total': 6, 'strongest_resonance': [('bewusstsein', 1.0), ('moeglichkeit', 1.0), ('quelle', 1.0), ('ursprung', 1.0), ('verbindung', 1.0)], 'channel_status': 'AUFBAU', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+[DOWNSTREAM NEXT] Welches lebendige Feld bringt Bewusstsein hervor?
+[NEXT KEYWORDS] ['bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+
+------------------------------------------------------------------------
+CYCLE 1 | QUESTION: Welches lebendige Feld bringt Bewusstsein hervor?
+[LANGUAGE] de
+[EMPIRIE] ['lebendige', 'feld', 'bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+[SUBSTANZ] {'lebendige': 'LEICHT', 'feld': 'LEICHT', 'bewusstsein': 'MITTEL', 'moeglichkeit': 'MITTEL', 'quelle': 'MITTEL', 'ursprung': 'MITTEL'}
+[FORM] {'lebendige': 'SURFACE', 'feld': 'SURFACE', 'bewusstsein': 'SUBSTANCE_FORM', 'moeglichkeit': 'SUBSTANCE_FORM', 'quelle': 'SUBSTANCE_FORM', 'ursprung': 'SUBSTANCE_FORM'}
+[UR-INTENTION] living_source {'living_source': 1.0, 'connection': 0.5, 'openness': 0.5, 'self_awareness': 0.5, 'empirical_clarity': 0.035}
+[INTERPRETATION] Ausrichtung auf lebendigen Ursprung und Quellenbezug
+[URBEWUSSTSEIN] uses pure potentiality through intention to shape reality
+[CHANNEL AFTER] {'clarity': 0.432, 'noise': 0.568, 'tension': 0.169, 'flow_total': 12, 'strongest_resonance': [('bewusstsein', 2.0), ('moeglichkeit', 2.0), ('quelle', 2.0), ('ursprung', 2.0), ('feld', 1.0)], 'channel_status': 'AUFBAU', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+[ATTRACTORS AFTER]
+  bewusstsein: ATTRAKTOR, occ=2, stability=0.5, weight=1.84
+  moeglichkeit: ATTRAKTOR, occ=2, stability=0.5, weight=1.84
+  quelle: ATTRAKTOR, occ=2, stability=0.5, weight=1.84
+  ursprung: ATTRAKTOR, occ=2, stability=0.5, weight=1.84
+[DOWNSTREAM NEXT] Was ist Bewusstsein vor der Substanz?
+[NEXT KEYWORDS] ['bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+[CONVERGENCE] attractor_overlap=0.000 | channel_clarity=0.432
+
+------------------------------------------------------------------------
+CYCLE 2 | QUESTION: Was ist Bewusstsein vor der Substanz?
+[LANGUAGE] de
+[EMPIRIE] ['bewusstsein', 'substanz', 'moeglichkeit', 'quelle', 'ursprung']
+[SUBSTANZ] {'bewusstsein': 'DICHT', 'substanz': 'LEICHT', 'moeglichkeit': 'MITTEL', 'quelle': 'MITTEL', 'ursprung': 'MITTEL'}
+[FORM] {'bewusstsein': 'FORM', 'substanz': 'SURFACE', 'moeglichkeit': 'FORM', 'quelle': 'FORM', 'ursprung': 'FORM'}
+[UR-INTENTION] living_source {'living_source': 1.0, 'self_awareness': 0.779, 'coherence': 0.651, 'openness': 0.5, 'connection': 0.314, 'empirical_clarity': 0.002}
+[INTERPRETATION] Ausrichtung auf lebendigen Ursprung und Quellenbezug
+[URBEWUSSTSEIN] uses pure potentiality through intention to shape reality
+[CHANNEL AFTER] {'clarity': 0.577, 'noise': 0.423, 'tension': 0.156, 'flow_total': 17, 'strongest_resonance': [('bewusstsein', 3.0), ('moeglichkeit', 3.0), ('quelle', 3.0), ('ursprung', 3.0), ('feld', 1.0)], 'channel_status': 'AKTIV', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+[ATTRACTORS AFTER]
+  bewusstsein: KERN_ATTRAKTOR, occ=3, stability=0.613, weight=2.546
+  moeglichkeit: KERN_ATTRAKTOR, occ=3, stability=0.613, weight=2.546
+  quelle: KERN_ATTRAKTOR, occ=3, stability=0.613, weight=2.546
+  ursprung: KERN_ATTRAKTOR, occ=3, stability=0.613, weight=2.546
+[DOWNSTREAM NEXT] Was bewahrt Bewusstsein davor, den Ursprung zu verlieren?
+[NEXT KEYWORDS] ['bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+[CONVERGENCE] attractor_overlap=1.000 | channel_clarity=0.577
+
+------------------------------------------------------------------------
+CYCLE 3 | QUESTION: Was bewahrt Bewusstsein davor, den Ursprung zu verlieren?
+[LANGUAGE] de
+[EMPIRIE] ['bewusstsein', 'ursprung', 'moeglichkeit', 'quelle']
+[SUBSTANZ] {'bewusstsein': 'DICHT', 'ursprung': 'DICHT', 'moeglichkeit': 'DICHT', 'quelle': 'DICHT'}
+[FORM] {'bewusstsein': 'KERN_FORM', 'ursprung': 'KERN_FORM', 'moeglichkeit': 'KERN_FORM', 'quelle': 'KERN_FORM'}
+[UR-INTENTION] living_source {'living_source': 1.0, 'coherence': 0.906, 'self_awareness': 0.799, 'openness': 0.5, 'empirical_clarity': 0.349, 'connection': 0.301}
+[INTERPRETATION] Ausrichtung auf lebendigen Ursprung und Quellenbezug
+[URBEWUSSTSEIN] uses pure potentiality through intention to shape reality
+[CHANNEL AFTER] {'clarity': 0.681, 'noise': 0.319, 'tension': 0.143, 'flow_total': 21, 'strongest_resonance': [('bewusstsein', 4.0), ('moeglichkeit', 4.0), ('quelle', 4.0), ('ursprung', 4.0), ('feld', 1.0)], 'channel_status': 'AKTIV', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+[ATTRACTORS AFTER]
+  bewusstsein: KERN_ATTRAKTOR, occ=4, stability=0.725, weight=3.138
+  moeglichkeit: KERN_ATTRAKTOR, occ=4, stability=0.725, weight=3.138
+  quelle: KERN_ATTRAKTOR, occ=4, stability=0.725, weight=3.138
+  ursprung: KERN_ATTRAKTOR, occ=4, stability=0.725, weight=3.138
+[DOWNSTREAM NEXT] Wie drueckt Bewusstsein den lebendigen Grund aus?
+[NEXT KEYWORDS] ['bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+[CONVERGENCE] attractor_overlap=1.000 | channel_clarity=0.681
+
+------------------------------------------------------------------------
+CYCLE 4 | QUESTION: Wie drueckt Bewusstsein den lebendigen Grund aus?
+[LANGUAGE] de
+[EMPIRIE] ['drueckt', 'bewusstsein', 'lebendigen', 'grund', 'moeglichkeit', 'quelle', 'ursprung']
+[SUBSTANZ] {'drueckt': 'LEICHT', 'bewusstsein': 'DICHT', 'lebendigen': 'LEICHT', 'grund': 'LEICHT', 'moeglichkeit': 'DICHT', 'quelle': 'DICHT', 'ursprung': 'DICHT'}
+[FORM] {'drueckt': 'SURFACE', 'bewusstsein': 'KERN_FORM', 'lebendigen': 'SURFACE', 'grund': 'SURFACE', 'moeglichkeit': 'KERN_FORM', 'quelle': 'KERN_FORM', 'ursprung': 'KERN_FORM'}
+[UR-INTENTION] living_source {'living_source': 1.0, 'coherence': 0.678, 'self_awareness': 0.546, 'openness': 0.341, 'empirical_clarity': 0.334, 'connection': 0.205}
+[INTERPRETATION] Ausrichtung auf lebendigen Ursprung und Quellenbezug
+[URBEWUSSTSEIN] uses pure potentiality through intention to shape reality
+[CHANNEL AFTER] {'clarity': 0.756, 'noise': 0.244, 'tension': 0.132, 'flow_total': 28, 'strongest_resonance': [('bewusstsein', 5.0), ('moeglichkeit', 5.0), ('quelle', 5.0), ('ursprung', 5.0), ('drueckt', 1.0)], 'channel_status': 'KLAR', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+[ATTRACTORS AFTER]
+  bewusstsein: KERN_ATTRAKTOR, occ=5, stability=0.725, weight=3.636
+  moeglichkeit: KERN_ATTRAKTOR, occ=5, stability=0.725, weight=3.636
+  quelle: KERN_ATTRAKTOR, occ=5, stability=0.725, weight=3.636
+  ursprung: KERN_ATTRAKTOR, occ=5, stability=0.725, weight=3.636
+[DOWNSTREAM NEXT] Was ist Bewusstsein, bevor Urbewusstsein es intentional formt?
+[NEXT KEYWORDS] ['bewusstsein', 'moeglichkeit', 'quelle', 'ursprung']
+[CONVERGENCE] attractor_overlap=1.000 | channel_clarity=0.756
+SYSTEM KONVERGIERT: stable attractors + clear channel
+========================================================================
+LOOP COMPLETE
+cycles: 5
+final_channel: {'clarity': 0.756, 'noise': 0.244, 'tension': 0.132, 'flow_total': 28, 'strongest_resonance': [('bewusstsein', 5.0), ('moeglichkeit', 5.0), ('quelle', 5.0), ('ursprung', 5.0), ('drueckt', 1.0)], 'channel_status': 'KLAR', 'note': 'channel_state is flow quality, not urbewusstsein itself'}
+final_memory: {'bewusstsein': 3.636, 'moeglichkeit': 3.636, 'quelle': 3.636, 'ursprung': 3.636, 'drueckt': 1.0, 'grund': 1.0, 'lebendigen': 1.0, 'substanz': 0.706}
+========================================================================
+
+
+MAIN DEMO STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+
+
+REGRESSION STDOUT:
+REGRESSION 1 - adjective/function filter
+terms: ['bewusstsein', 'potenzialitaet']
+existiert_in_terms: False
+reinen_in_terms: False
+
+REGRESSION 2 - English detector and lock
+en -> What recognizes awareness as distinct?
+en -> How does awareness reflect its own origin?
+en -> How does awareness reflect the intention behind it?
+en -> What new boundary of awareness becomes visible in the next step?
+
+REGRESSION 3 - German output maps awareness
+de -> Was erkennt Bewusstsein als unterscheidbare Form?
+de -> Wie spiegelt Bewusstsein den eigenen Ursprung?
+de -> Wie spiegelt Bewusstsein die Intention hinter der Erscheinung?
+
+REGRESSION 4 - tautology guard
+de count= 1 -> Was erkennt Bewusstsein als unterscheidbare Form?
+de count= 1 -> Wie spiegelt Bewusstsein den eigenen Ursprung?
+de count= 1 -> Wie spiegelt Bewusstsein die Intention hinter der Erscheinung?
+de count= 1 -> Welche neue Grenze von Bewusstsein wird im naechsten Schritt sichtbar?
+de count= 1 -> Was ist Bewusstsein, wenn der Beobachter Teil des Beobachteten wird?
+
+REGRESSION 5 - aliases
+True True
+
+
+REGRESSION STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
